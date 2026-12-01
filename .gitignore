@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+# --- Gizli bilgiler (.env) ----------------------------------------------------
+# Gerçek anahtarlar ASLA repoya girmez.
+.env
+.env.*
+# İstisna: değişken ADLARINI (değer değil) gösteren örnek dosya commit edilir.
+!.env.example

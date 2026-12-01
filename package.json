@@ -1,0 +1,12 @@
+{
+  "name": "github-egitim-deneme",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Git ve GitHub eğitim videosu için deneme reposu",
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "node --check scripts/lint.mjs && node --check scripts/build.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"scripts/*.test.mjs\""
+  }
+}
