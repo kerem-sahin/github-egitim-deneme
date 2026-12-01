@@ -4,4 +4,4 @@ Bu repo, Divizyon Günlüğü ekibinin Git ve GitHub eğitim videosu için açı
 
 ## Karşılama
 
-Hoş geldin.
+Günlüğe hoş geldin! İlk kaydını bugün bırak.
