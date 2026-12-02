@@ -4,4 +4,4 @@ Bu repo, Divizyon Günlüğü ekibinin Git ve GitHub eğitim videosu için açı
 
 ## Karşılama
 
-Hoş geldin.
+Hoş geldin, Squad 01!
